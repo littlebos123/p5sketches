@@ -1,0 +1,56 @@
+[
+  {
+    "title": "one_of_those_crazy_girls",
+    "artist": "paramore",
+    "length": 213,
+    "genre": "rock"
+  },
+  {
+    "title": "beaches",
+    "artist": "beabadoobee",
+    "length": 230,
+    "genre": "indie_pop"
+  },
+  {
+    "title": "seasons",
+    "artist": "wave_to_earth",
+    "length": 256,
+    "genre": "indie_pop"
+  },
+  {
+    "title": "paradise",
+    "artist": "rude-a",
+    "length": 173,
+    "genre": "j_pop"
+  },
+  {
+    "title": "millions",
+    "artist": "gerard_way",
+    "length": 208,
+    "genre": "alt_rock"
+  },
+  {
+    "title": "russian_roulette",
+    "artist": "porter_robinson",
+    "length": 388,
+    "genre": "indie_pop"
+  },
+  {
+    "title": "american_idiot",
+    "artist": "green_day",
+    "length": 176,
+    "genre": "punk_rock"
+  },
+  {
+    "title": "no_surprises",
+    "artist": "radiohead",
+    "length": 229,
+    "genre": "alt_rock"
+  },
+  {
+    "title": "bokura",
+    "artist": "lucklife",
+    "length": 302,
+    "genre": "j_pop"
+  }
+]
