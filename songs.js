@@ -1,3 +1,5 @@
+// Written with the assistance of Google Gemini
+
 let songs;
 let genreColors = {
     rock: "crimson",
