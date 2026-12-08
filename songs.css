@@ -1,0 +1,85 @@
+@font-face {
+    font-family: "arboria", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    src: url(https://use.typekit.net/vhs6rqi.css);
+
+    font-family: "arboria", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+
+    font-family: "arboria", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+
+    font-family: "arboria", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+
+    font-family: "arboria", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+
+    font-family: "arboria", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+
+}
+
+body {
+    padding: 2rem;
+    background-color: beige;
+    font-family: "arboria", sans-serif;
+}
+
+h1 {
+ color:rgb(67, 58, 54)
+}
+
+h2 {
+ color:rgb(67, 58, 54)
+}
+
+p {
+    color:rgb(101, 83, 69)
+
+}
+
+button {
+    color:rgb(67, 58, 54)
+
+}
+
+.filter {
+    background-color: white;
+    border-radius: 1rem;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+#songs {
+ display: grid;
+ grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+ gap: 2rem;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.60);
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+}
+
+.card canvas {
+            height: 120px;
+            display: block;
+}
