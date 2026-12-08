@@ -9,18 +9,24 @@
 
 </head>
 <body>
-    <a href="songsdrawings.html">Draft drawings</a>
-
+    <nav class="nav-links">
+        <a href="songsdrawings.html">Draft drawings</a>
+        <a href="songsabout.html">About</a>
+    </nav>
 
     <h1>Song Squiggles</h1>
-    <p>Songs with shorter durations make shorter and looser squiggles, while longer songs make longer, tighter, and more loopy ones.</p>
+    
+    <div class="description">
+        <p>Songs with shorter durations make shorter and looser squiggles, while longer songs make longer, tighter, and more loopy ones. See more in the About page.</p>
+    </div>
+    
     <div class="filters">
-    <button class="filter selected" data-genre="All">All</button>
-    <button class="filter" data-genre="rock">Rock</button>
-    <button class="filter" data-genre="indie_pop">Indie Pop</button>
-    <button class="filter" data-genre="j_pop">J-Pop</button>
-    <button class="filter" data-genre="alt_rock">Alt Rock</button>
-    <button class="filter" data-genre="punk_rock">Punk Rock</button>
+        <button class="filter selected" data-genre="All">All</button>
+        <button class="filter" data-genre="rock">Rock</button>
+        <button class="filter" data-genre="indie_pop">Indie Pop</button>
+        <button class="filter" data-genre="j_pop">J-Pop</button>
+        <button class="filter" data-genre="alt_rock">Alt Rock</button>
+        <button class="filter" data-genre="punk_rock">Punk Rock</button>
 </div>
     <div id="songs"></div>
     <script src="songs.js"></script>

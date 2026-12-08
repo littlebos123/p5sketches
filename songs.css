@@ -62,6 +62,11 @@ button {
     margin-bottom: 2rem;
 }
 
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
 a {
     color:rgb(67, 58, 54)
 }
@@ -90,4 +95,8 @@ a {
 
 img {
     max-width: 50rem;
+}
+
+.description {
+    width: 70%;
 }

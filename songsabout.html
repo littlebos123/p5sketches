@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Song squiggles about</title>
+
+    <link rel="stylesheet" href="songs.css">
+
+</head>
+<body>
+    <a href="songs.html">Back</a>
+
+    <h1>How to read the data</h1>
+    <div class="description">
+        <p>The line color is based on the song genre:</p>
+        <p>Rock: red,
+        Indie pop: blue, 
+        J-pop: purple,
+        Alt rock: green,
+        Punk rock: orange</p>
+        <p>The squiggle length and loopy-ness are based on the song duration. It’s a walker that starts in the center of the canvas, using Math.random() to slightly change the direction as it steps. The length variable controls both the number of steps and the number of turns using Math.floor(). I also used Google Gemini to help me add code using pad and pullX/Y to pull the walker away from the edges and toward the center, preventing the lines from leaving the canvas. The filter buttons can sort through all the songs in a given genre.</p>
+    </div>
+
+    <div id="songsabout"></div>
+
+</body>
+</html>
